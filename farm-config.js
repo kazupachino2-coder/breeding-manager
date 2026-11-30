@@ -1,4 +1,4 @@
-// ===== 太田さんの設定 =====
+// ===== 太田さん（太田カズサクさん）の設定 =====
 // このファイルの名前を「farm-config.js」に変えて、太田さんの index.html と同じ場所（GitHub）に置きます。
 // 「ここに入れる」と書いてあるところだけ書きかえてください。ほかの細かい設定は、ツールの初期設定の画面で入れます。
 window.FARM_CONFIG = {
@@ -7,13 +7,13 @@ window.FARM_CONFIG = {
   // noSetupPrompt は入れない（最初に開いたとき初期設定を出すため）
   // Firebase のつなぎ先：Firebaseの「プロジェクトの設定」→「マイアプリ」の firebaseConfig の中身を貼る
   firebase: {
-    apiKey: "ここに入れる",
-    authDomain: "ここに入れる",
-    databaseURL: "ここに入れる",
-    projectId: "ここに入れる",
-    storageBucket: "ここに入れる",
-    messagingSenderId: "ここに入れる",
-    appId: "ここに入れる"
+    apiKey: "AIzaSyB0ZF5YLx8e5IO4DOJekmQDzQtZNUqldvI",
+    authDomain: "kazusaku-breeding.firebaseapp.com",
+    databaseURL: "https://kazusaku-breeding-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "kazusaku-breeding",
+    storageBucket: "kazusaku-breeding.firebasestorage.app",
+    messagingSenderId: "1090977511525",
+    appId: "1:1090977511525:web:274ba212f58c75cb0dae8c"
   },
   dataPath: 'data/farm',   // このままでよい（ルールと合わせてある）
   vetPath: 'vet/farm',     // このままでよい
